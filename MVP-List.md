@@ -12,17 +12,21 @@ This app is designed to be a clone of stack overflow, a form for asking programm
 
 ### 3. Users can ask questions/make posts (2 days)
 * Logged in users can ask a question
+* Users can delete their posts
 * Users can edit their own questions
 * Users can view a list of open questions
 
-### 4. Up/downvotes (1 day)
+### 4. Comments (2 days)
+* Users can post comments and reply to other comments
+* Users can edit their comments
+* Users can delete their own comments
+
+### 5. Up/downvotes (1 day)
 * Logged in users can up/downvote a post
+* Users can change the direction of their vote but not remove it
 * Current score of a post if visible
 
-### 5. Search (2 days)
+### 6. Search (2 days)
 * Users can search for posts
-
-### 6. Comments (2 days)
-* Users can post comments and reply to other comments
 
 ### 7. production README (.5 days)
