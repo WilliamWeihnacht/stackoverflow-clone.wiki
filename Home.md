@@ -2,8 +2,8 @@ Welcome to the wiki for this project.
 
 [Link to live site]()
 
-* [Schema]()
+* [Schema](Schema)
 * [MVP List](MVP-list)
 * [Sample State]()
-* [Backend Routes]()
-* [Frontend Routes]()
+* [Backend Routes](Backend-Routes)
+* [Frontend Routes](Frontend-Routes)
