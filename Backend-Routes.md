@@ -25,7 +25,6 @@
 * `PATCH /api/comments` -  edit a answer
 
 `votes`
-* maybe these should also be nested, not sure
 * `POST /api/votes` - create a new vote
 * `PATCH /api/votes` - edit a vote
 * `DELETE /api/votes` - delete a vote
