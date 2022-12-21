@@ -4,6 +4,6 @@ Welcome to the wiki for this project.
 
 * [Schema](Schema)
 * [MVP List](MVP-list)
-* [Sample State]()
+* [Sample State](Sample-State)
 * [Backend Routes](Backend-Routes)
 * [Frontend Routes](Frontend-Routes)
