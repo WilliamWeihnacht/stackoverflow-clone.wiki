@@ -22,12 +22,12 @@
       }
     },
     answers: {
-        1: {
-            id: 1,
-            user_id: 25,
-            body: "Yes",
-            question_id: 3
-        }
+      1: {
+        id: 1,
+          user_id: 25,
+          body: "Yes",
+        question_id: 3
+      }
     },
     users: {
       11: {
@@ -40,11 +40,11 @@
       }
     },
     question_votes: {
-        1: {
-           id: 1, 
-           userId: 11,
-           question_id: 1,
-           upvote: true
+      1: {
+       id: 1, 
+         userId: 11,
+         question_id: 1,
+         upvote: true
         }
     }
   },
