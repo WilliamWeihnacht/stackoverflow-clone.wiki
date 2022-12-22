@@ -21,6 +21,14 @@
         authorId: 11,
       }
     },
+    answers: {
+        1: {
+            id: 1,
+            user_id: 25,
+            body: "Yes",
+            question_id: 3
+        }
+    },
     users: {
       11: {
         id: 11,
@@ -31,12 +39,12 @@
         username: "wwhynot",
       }
     },
-    //TODO
-    likes: {
+    question_votes: {
         1: {
            id: 1, 
-           userId: 2,
-           chirpId: 1
+           userId: 11,
+           question_id: 1,
+           upvote: true
         }
     }
   },
