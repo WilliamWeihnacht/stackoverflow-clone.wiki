@@ -10,8 +10,8 @@
       },
       2: {
         id: 2,
-        title: "Why does my <p> tag look so small?",
-        body: "lorem ipsum",
+        title: "Lorem ipsum",
+        body: "dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
         authorId: 25,
       },
       3: {
