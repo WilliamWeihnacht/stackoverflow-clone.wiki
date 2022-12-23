@@ -6,27 +6,27 @@
         id: 1,
         title: "How to center a div?",
         body: "Please help me",
-        user_id: 11,
+        userId: 11,
       },
       2: {
         id: 2,
         title: "Lorem ipsum",
         body: "dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-        authorId: 25,
+        userId: 25,
       },
       3: {
         id: 3,
         title: "How react?",
         body: "halp",
-        authorId: 11,
+        userId: 11,
       }
     },
     answers: {
       1: {
         id: 1,
-          user_id: 25,
+          userId: 25,
           body: "Yes",
-        question_id: 3
+        questionId: 3
       }
     },
     users: {
@@ -39,7 +39,7 @@
         username: "wwhynot",
       }
     },
-    question_votes: {
+    questionVotes: {
       1: {
        id: 1, 
          userId: 11,
