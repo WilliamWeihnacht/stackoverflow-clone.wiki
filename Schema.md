@@ -7,7 +7,7 @@
 |`password_digest`| string    | not null                  |
 | `session_token` | string    | not null, indexed, unique |
 
-* `has_many posts`
+* `has_many questions`
 * `has_many answers`
 
 # `questions`
