@@ -6,6 +6,7 @@
 | `username`      | string    | not null, indexed, unique |
 |`password_digest`| string    | not null                  |
 | `session_token` | string    | not null, indexed, unique |
+| `email`         | string    | not null, unique          |
 
 * `has_many questions`
 * `has_many answers`
