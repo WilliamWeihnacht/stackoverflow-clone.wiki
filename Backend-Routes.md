@@ -13,14 +13,14 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-`posts`
+`questions`
 * `GET /api/posts` - lists posts
 * `GET /api/posts/:id` - returns a specific post and its answers
 * `POST /api/posts` - creates a post
 * `PATCH /api/posts/:id` - edit a post
 * `DELETE /api/posts/:id` - remove a post
 
-`comments`
+`answers`
 * `POST /api/comments` - Create a new answer
 * `DELETE /api/comments` -  remove a answer
 * `PATCH /api/comments` -  edit a answer
